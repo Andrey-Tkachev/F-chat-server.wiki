@@ -15,11 +15,12 @@
 
 - **GetDialog**
   
-  Получить всю историю сообщений. (См. response event Dialog)
+`socket.emit("GetDialog");`
+Получить всю историю сообщений. (См. response event Dialog)
 
 - **Message**
 
-`socket.emit("Message", message_object)`
+`socket.emit("Message", Json_message);`
 
 Отправка сообщения в формате {data: "message data"}.
 
