@@ -16,4 +16,10 @@
 
 `socket.on('Message', function( JSON_message ) { ... });`
 
-Сообщение от другого клиента. JSON_message == {id:"", data:"", date:"", user_id:"", room_id:""}
+Сообщение от другого клиента. JSON_message == {id:"", data:"", date:"", user_id:""}
+
+- **Dialog**
+
+`socket.on('Dialog', function( JSON_dialog ) { ... });`
+
+Весь диалог в формате  JSON_dialog == {dialog: [{id:"", data:"", date:"", user_id:""}, {  ...  }]}
