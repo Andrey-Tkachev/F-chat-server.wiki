@@ -11,13 +11,17 @@
 `socket.emit("JoinRoom");`
 
 Запрос на поиск комнаты.
-Результат: ответ с id комнаты.
+Результат: ответ с id комнаты. (см. response events)
+
+- **GetDialog**
+  
+  Получить всю историю сообщений. (См. response event Dialog)
 
 - **Message**
 
 `socket.emit("Message", message_object)`
 
-Отправка сообщения (текста, или чего-то еще).
+Отправка сообщения в формате {data: "message data"}.
 
 - **Leave**
 
