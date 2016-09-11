@@ -2,18 +2,18 @@
 
 - **UserId**
 
-`socket.on('UserId', function( user_id ) { ... })`
+`socket.on('UserId', function( user_id ) { ... });`
 
 Ответ на Init
 
 - **RoomId** 
 
-`socket.on('UserId', function( user_id ) { ... })`
+`socket.on('RoomId', function( RoomId ) { ... });`
 
-Ответ на JoinRoom
+Ответ на JoinRoom.
 
 - **Message**
 
-`socket.on('Message', function( JSON_message ) { ... })`
+`socket.on('Message', function( JSON_message ) { ... });`
 
-Новое сообщение, в формате json, c полями модели Message
+Новое сообщение, в формате json, c полями модели Message.
