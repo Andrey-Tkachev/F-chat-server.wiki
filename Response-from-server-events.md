@@ -1,0 +1,19 @@
+# Response
+
+- **UserId**
+
+`socket.on('UserId', function( JSON_userId ) { ... });`
+
+Ответ на Init: JSON_userId == {user_id: "id"}
+
+- **RoomId** 
+
+`socket.on('RoomId', function( Json_roomId ) { ... });`
+
+Ответ на JoinRoom : JSON_roomrId == {room_id: "id"}
+
+- **Message**
+
+`socket.on('Message', function( JSON_message ) { ... });`
+
+Сообщение от другого клиента. JSON_message == {id:"", data:"", date:"", user_id:"", room_id:""}
