@@ -1,13 +1,13 @@
 #Requests
 - **Init**
-`socket.send("Init");`
+`socket.emit("Init");`
 
 Используется для инициализации соединяния. 
 Результат: ответ с id пользователя.
 
 - **JoinRoom**
 
-`socket.send("JoinRoom");`
+`socket.emit("JoinRoom");`
 Запрос на поиск комнаты.
 Результат: ответ с id комнаты.
 
@@ -19,7 +19,7 @@
 
 - **Leave**
 
-`socket.send('Leave')`
+`socket.emit('Leave')`
 
 Покинуть комнату.
 
