@@ -4,15 +4,21 @@
 
 `socket.emit("Init");`
 
+`socket.emit("Init", nickname);`
+
 Используется для инициализации соединяния. 
-Результат: ответ с id пользователя.
+**Параметр nickname не обязательный**. Формат nickname: {nickname: "some_name"}
+
+Результат: событие UserId с id пользователя.
 
 - **JoinRoom**
 
 `socket.emit("JoinRoom");`
 
-Запрос на поиск комнаты.
-Результат: ответ с id комнаты. (см. response events)
+`socket.emit("JoinRoom", room_id);`
+
+Запрос на **поиск** комнаты **или** подключение **к уже известной** с id == room_id.
+Результат: событие RoomId с id комнаты. (см. response events)
 
 - **GetDialog**
   
