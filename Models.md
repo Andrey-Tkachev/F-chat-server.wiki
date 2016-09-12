@@ -1,9 +1,9 @@
 #Message Model
-###Fields
+### Fields
 - id (type: id)
 - data (type: string)
 - date (type: date)
-- room_ref (type: id) 
+- room_id (type: id) 
 - user_id (type: id)
 
 # Room Model
