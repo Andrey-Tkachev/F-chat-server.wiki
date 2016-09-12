@@ -7,7 +7,8 @@
 `socket.emit("Init", nickname);`
 
 Используется для инициализации соединяния. 
-**Параметр nickname не обязательный**. Формат nickname: {nickname: "some_name"}
+**Параметр nickname не обязательный**. 
+Формат nickname: {nickname: "some_name"}
 
 Результат: событие UserId с id пользователя.
 
