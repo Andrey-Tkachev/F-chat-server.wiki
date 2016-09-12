@@ -11,3 +11,8 @@
 - id (type: id)
 - users (type: array of ids)
 - status ('full', 'empty', 'wait', 'dead')
+
+# User Model
+### Fields
+- id
+- nick (type: string)
