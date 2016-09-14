@@ -22,4 +22,4 @@
 
 `socket.on('Dialog', function( JSON_dialog ) { ... });`
 
-Весь диалог в формате  JSON_dialog == {dialog: [{id:"", data:"", date:"", user_id:""}, {  ...  }]}
+Весь диалог в формате  JSON_dialog == [{id:"", data:"", date:"", user_id:"", room_id: ""}, {  ...  }]
