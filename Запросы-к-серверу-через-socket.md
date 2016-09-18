@@ -17,9 +17,10 @@
 
 `socket.emit("JoinRoom");`
 
-`socket.emit("JoinRoom", room_id);`
+`socket.emit("JoinRoom", room_json);`
 
-Запрос на **поиск** комнаты **или** подключение **к уже известной** с id == room_id.
+Запрос на **поиск** комнаты **или** подключение **к уже известной** с id == room_json.room_id
+room_json == `{ room_id: 'someid'}`
 Результат: событие RoomId с id комнаты. (см. response events)
 
 - **SearchUser**
