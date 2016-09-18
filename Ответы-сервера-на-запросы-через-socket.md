@@ -12,6 +12,12 @@
 
 Ответ на JoinRoom : JSON_roomrId == {room_id: "id"}
 
+- **RoomsList**
+
+`socket.on('RoomInfo', function( rooms_json ) { ... });
+
+Ответ на 'GetRoomsList'. rooms_json == `[ { room_id: "", users:[ {username:"", user_pic:""} ] } ]`
+
 - **Message**
 
 `socket.on('Message', function( JSON_message ) { ... });`
