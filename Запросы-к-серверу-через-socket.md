@@ -2,15 +2,16 @@
 
 - **Init**
 
-`socket.emit("Init");`
+`socket.emit("Auth", access_token_json);`
 
-`socket.emit("Init", nickname);`
+Самый первый, обязательный запрос.
+**access_token_json** - обязательный параметр, в формате {token: 'FFF000'}, где 'FFF000' - токен полученный при авторизации.
 
-Используется для инициализации соединяния. 
-**Параметр nickname не обязательный**. 
-Формат nickname: {nickname: "some_name"}
+- **GetRoomsList**
 
-Результат: событие UserId с id пользователя.
+`socket.emit("GetRoomsList");`
+
+Получить список всех комнат пользователя.
 
 - **JoinRoom**
 
