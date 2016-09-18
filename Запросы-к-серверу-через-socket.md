@@ -1,6 +1,6 @@
 #Requests
 
-- **Init**
+- **Auth**
 
 `socket.emit("Auth", access_token_json);`
 
@@ -11,7 +11,7 @@
 
 `socket.emit("GetRoomsList");`
 
-Получить список всех комнат пользователя.
+Получить список **всех** комнат пользователя.
 
 - **JoinRoom**
 
