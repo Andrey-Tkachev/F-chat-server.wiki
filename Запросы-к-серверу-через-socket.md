@@ -31,15 +31,6 @@ room_json == `{ room_id: 'someid'}`
 
 user_info_json == `{username_pref: "user..."}`
 
-- **SearchUser**
-
-`socket.emit("SearchUser", user_info_json);`
-
-Поиск пользователей, по первым буквам username. 
-
-user_info_json == `{username_pref: "user..."}`
-
-
 - **CreateRoom**
   
 `socket.emit("CreateRoom", room_json);`
