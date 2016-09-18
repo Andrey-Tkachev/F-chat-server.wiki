@@ -30,10 +30,22 @@
 
 user_info_json == `{username_pref: "user..."}`
 
-- **GetDialog**
+- **SearchUser**
+
+`socket.emit("SearchUser", user_info_json);`
+
+Поиск пользователей, по первым буквам username. 
+
+user_info_json == `{username_pref: "user..."}`
+
+
+- **CreateRoom**
   
-`socket.emit("GetDialog");`
-Получить всю историю сообщений. (См. response event Dialog)
+`socket.emit("CreateRoom", room_json);`
+
+Создать комнату для общения с пользователями из **room_json.users**
+
+`room_json == {room_name: "", users:[{username: "somename"}]}`, где "somename" - существующие username's.
 
 - **Message**
 
