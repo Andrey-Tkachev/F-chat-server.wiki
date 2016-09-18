@@ -22,6 +22,14 @@
 Запрос на **поиск** комнаты **или** подключение **к уже известной** с id == room_id.
 Результат: событие RoomId с id комнаты. (см. response events)
 
+- **SearchUser**
+
+`socket.emit("SearchUser", user_info_json);`
+
+Поиск пользователей, по первым буквам username. 
+
+user_info_json == `{username_pref: "user..."}`
+
 - **GetDialog**
   
 `socket.emit("GetDialog");`
